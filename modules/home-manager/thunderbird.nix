@@ -1,6 +1,6 @@
-_: {
+{ pkgs, ... }: {
   programs.thunderbird = {
-    enable = true;
+    enable = pkgs.stdenv.hostPlatform.isLinux;
 
     profiles.default = {
       isDefault = true;
