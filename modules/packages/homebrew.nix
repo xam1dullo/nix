@@ -4,7 +4,6 @@ _: {
     brews = [
       "doctl"
       "beads"
-      "nginx" # `brew services start nginx` to run as a managed service
     ];
     casks = [
       # Development Tools
@@ -12,11 +11,6 @@ _: {
       # visual-studio-code: now managed by nix (programs.vscode in modules/home-manager/vscode.nix)
       # zed: app kept as cask here, but settings/extensions managed by nix (programs.zed-editor, package=null)
       "zed"
-      "postman"
-      "termius"
-      "proxyman"
-      "utm"
-      "dbeaver-community"
 
       # Communication Tools
       "telegram"
@@ -24,12 +18,10 @@ _: {
       # Utility Tools
       # "syncthing"
       "obsidian"
-      "wakatime"
       "font-jetbrains-mono-nerd-font"
 
       # Entertainment Tools
       "vlc"
-      "obs"
 
       # Productivity Tools
       "raycast"
@@ -39,8 +31,6 @@ _: {
     ];
     onActivation = {
       autoUpdate = true;
-      cleanup = "uninstall";
-      extraFlags = [ "--force-cleanup" ];
       upgrade = true;
     };
 

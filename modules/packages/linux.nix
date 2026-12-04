@@ -16,5 +16,6 @@ with pkgs; [
   guvcview
   postman
   vlc
+  texliveFull
   go
 ]

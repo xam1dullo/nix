@@ -57,7 +57,6 @@ with pkgs;
   jq
   tmux
   zsh-powerlevel10k
-  texliveFull
 
   # Python packages
   python3
